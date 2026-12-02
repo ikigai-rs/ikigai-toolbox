@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0
+
+- Moved to ikigai-core 0.5.7, which enables clean reuse by default (ledger #4659).
+  Bump the minor version because the public API exposes core types.
+- Update ikigai-fn to 0.13.0, ikigai-conformance to 0.16.0, and ikigai-rdf and
+  ikigai-fs to 0.7.0 so hosts and tests link one core.
+
 ## 0.5.1
 
 - Tighten `TOOLBOX_CSP` to deny unlisted resource types and limit images to the
